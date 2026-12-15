@@ -18,6 +18,7 @@ AI agent security researcher and Python developer building practical tools for p
 | [Auth Boundaries Detector](https://github.com/Perfex-3437/Auth-Boundaries-Inconsistency-Detector) | Explainable OpenAPI analysis for trust and authorization inconsistencies. |
 | [Attack Graph Simulator](https://github.com/Perfex-3437/Attack-Graph-Simulator) | Bayesian attack-path modeling and interactive visualization for adversarial systems. |
 | [Nightly Vulnerability Scanner](https://github.com/Perfex-3437/Nightly-vuln-scanner) | Automated repository scanning with scheduled targets and notifications. |
+| [FRAUD-RLA](https://github.com/Perfex-3437/FRAUD-RLA) | Adversarial-ML prototype that evaluates fraud-classifier decision-boundary brittleness with constrained reinforcement learning. |
 
 ## Research and writing
 
