@@ -13,7 +13,6 @@ AI agent security researcher and Python developer building practical tools for p
 
 | Project | Proof of capability |
 | --- | --- |
-| [Web3 AI Hallucination Audit](https://github.com/Perfex-3437/web3-ai-hallucination-audit) | Authorized screening service for hallucination, prompt-injection, and data-leakage behavior in AI agents. |
 | [AgentHardener](https://github.com/Perfex-3437/AgentHardener) | Zero-dependency runtime guardrails for agent loops, prompt-injection signatures, and context limits. |
 | [Pickle Bomb Detector](https://github.com/Perfex-3437/Pickle-bomb-detector) | Python scanner for unsafe deserialization patterns in ML and AI infrastructure. |
 | [Auth Boundaries Detector](https://github.com/Perfex-3437/Auth-Boundaries-Inconsistency-Detector) | Explainable OpenAPI analysis for trust and authorization inconsistencies. |
