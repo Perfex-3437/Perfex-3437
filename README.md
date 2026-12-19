@@ -1,48 +1,66 @@
-# Etoro
+# Etoro Udofia
 
-17-year-old AI/RL builder working on adaptive AI-agent security, adversarial machine learning, and cost controls for production LLM systems.
+Junior software developer building practical frontend applications, backend APIs, automation tools, and developer workflows.
 
-I turn model failures into bounded experiments: learn which attacks work, measure the failure, reproduce it, and build the guardrail.
+I learn by shipping small working systems, testing them, documenting the decisions, and improving them from real feedback.
 
 ## Start here
 
-### 1. [TriAgent](https://github.com/Perfex-3437/TriAgent)
+### [RoofQuote Engine](https://github.com/Perfex-3437/roofquote-engine)
 
-**Adaptive prompt-injection evaluation for AI agents.** Uses strategy selection, payload mutation, synthetic-secret leakage checks, authorization scope, request budgets, and reproducible reports. The current release is an adaptive research baseline; GRPO-based policy optimization is the next research milestone.
+A multi-tenant roof quote and inspection-booking application prepared for Vercel deployment.
 
-**Proof:** local benchmark, terminal result, reproducible tests, and explicit limitations in the README.
+- Mobile-first HTML and JavaScript interface
+- Tenant configuration with demo fallback
+- Serverless API endpoints
+- Gumroad subscription verification
+- Cal.com booking support
+- Input handling, tenant-boundary checks, and security headers
 
-### 2. [FRAUD-RLA](https://github.com/Perfex-3437/FRAUD-RLA)
+### [wt-env](https://github.com/Perfex-3437/wt-env)
 
-**PPO-based adversarial evaluation of a fraud classifier.** A constrained RL agent searches an XGBoost decision boundary and records whether a bounded feature mutation changes the classifier decision.
+A Go CLI for managing Git worktrees and environment files during local development.
 
-**Proof:** reproducible training workflow, terminal-result example, attacker/defender design, and offline-only safety boundary.
+- `init`, `add`, `sync`, and `list` commands
+- Copies environment files into new worktrees
+- Preserves local overrides during synchronization
+- Automatically offsets development ports
+- Cross-compilation targets for Linux and Windows
 
-### 3. [DoW API Cost Guard](https://github.com/Perfex-3437/DoW-API-Cost-Guard)
+### [E-commerce customer-support triage](https://github.com/Perfex-3437/ecom-cs-triage)
 
-**Middleware for Denial-of-Wallet risk in LLM applications.** Estimates planned token cost, blocks requests over a per-request ceiling, and opens a session circuit breaker before runaway API spend accumulates.
+A working support-automation demo that classifies customer messages and routes them to the right next step.
 
-**Proof:** dependency-free implementation, three passing tests, integration example, and clear production limitations.
+- Intent classification
+- Mock order lookup
+- Draft response generation
+- Human escalation for chargebacks and high-risk cases
+- Token and API-cost tracking
+- Dashboard metrics for ticket volume and resolution
 
-## Research themes
+## More projects
 
-- LLM security and prompt-injection testing
-- Reinforcement learning for adaptive evaluation
-- GRPO and reward-driven agent search
-- PPO and adversarial machine learning
-- AI-agent tool and trust boundaries
-- Leakage, reliability, and regression evaluation
-- API cost containment and safe deployment
+- [TriAgent](https://github.com/Perfex-3437/TriAgent) — bounded AI-agent evaluation and prompt-injection testing.
+- [DoW API Cost Guard](https://github.com/Perfex-3437/DoW-API-Cost-Guard) — middleware for limiting runaway LLM API spend.
+- [FRAUD-RLA](https://github.com/Perfex-3437/FRAUD-RLA) — an offline reinforcement-learning experiment for adversarial classifier evaluation.
+- [Three-body simulation](https://github.com/Perfex-3437/three-body-web-preview) — an interactive browser simulation with real-time canvas rendering.
+
+## Technical focus
+
+- **Languages:** Python, JavaScript, Go, HTML, CSS
+- **Frontend:** responsive interfaces, vanilla JavaScript, Tailwind CSS, forms, API integration
+- **Backend:** Node.js, serverless functions, REST-style APIs, environment configuration
+- **Tools:** Git, GitHub, Vercel, Render, Telegram Bot API, Gumroad API, Cal.com
+- **Practices:** debugging, testing, security-minded input handling, documentation, and clear project limitations
 
 ## Writing
 
-- [How TriAgent Leaked a Secret Code It Was Never Supposed to Find](https://perfec.hashnode.dev/how-triagent-leaked-a-secret-code-it-was-never-supposed-to-find)
-- [When Your AI Agent Learns to Break Itself](https://perfec.hashnode.dev/when-your-ai-agent-learns-to-break-itself)
-- [How I Built an AI Red Teaming Lab on a $0 Budget](https://perfec.hashnode.dev/how-i-built-an-ai-red-teaming-lab-on-a-0-budget-and-a-3-8gb-data-cap)
-- [When Reinforcement Learning Is the Wrong Tool](https://perfec.hashnode.dev/when-reinforcement-learning-is-the-wrong-tool)
+I write about software projects, debugging, AI systems, and lessons from building:
 
-## Supporting work
+- [Hashnode articles](https://perfec.hashnode.dev)
 
-[AgentHardener](https://github.com/Perfex-3437/AgentHardener) · [Attack Graph Simulator](https://github.com/Perfex-3437/Attack-Graph-Simulator) · [Auth Boundaries Detector](https://github.com/Perfex-3437/Auth-Boundaries-Inconsistency-Detector) · [Pickle Bomb Detector](https://github.com/Perfex-3437/Pickle-bomb-detector) · [Nightly Vulnerability Scanner](https://github.com/Perfex-3437/Nightly-vuln-scanner)
+## What I am looking for
 
-[All repositories](https://github.com/Perfex-3437?tab=repositories)
+A junior developer opportunity where I can contribute to frontend, backend, or full-stack work, explain my code clearly, and grow quickly with a practical engineering team.
+
+[View all repositories](https://github.com/Perfex-3437?tab=repositories)
